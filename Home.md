@@ -13,3 +13,6 @@ However, Gibson's format of the asset data of a space (i.e. each folder in `gibs
 5. you need to preserve the naming convention of the existing asset folders. 
 
 
+### How can I run Gibson Env in headless mode?
+
+See [this guide](https://github.com/StanfordVL/GibsonEnv/wiki/Running-GibsonEnv-on-headless-server) for more details.
