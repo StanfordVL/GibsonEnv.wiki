@@ -18,3 +18,5 @@ However, Gibson's format of the asset data of a space (i.e. each folder in `gibs
 See [this guide](https://github.com/StanfordVL/GibsonEnv/wiki/Running-GibsonEnv-on-headless-server) for more details.
 
 ### How can I run multiple Gibson instances on one machine?
+
+### How can I run multiple Gibson on NGC?
