@@ -9,8 +9,8 @@ To generate your MD5 checksum on Linux, rutn `md5sum path/to/file` on the downlo
 | File Name | MD5 checksum |
 | --- | --- |
 | 2d3ds_for_gibson.tar.gz | ce7149996b48018e933ac9afd571049b |
-| gibson_tiny.tar.gz | 67ec9dd5cd856d58fddc16589374cb90 |
-| gibson_medium.tar.gz | 5e962eba9c4d43c51311b18de1314521 |
-| gibson_full.tar.gz | 38323983b4c448ac3640b57424616d9f |
-| gibson_fullplus.tar.gz | 05530db8dd021f81fd480ab725945c14 |
+| gibson_tiny.tar.gz | 197648da57cf3abbd413b40bfb2967db |
+| gibson_medium.tar.gz | 7d188a04d075784d0c075b6b30b12d19 |
+| gibson_full.tar.gz | ea13951e852cb83c309e9a50d65ee45d |
+| gibson_fullplus.tar.gz | 19d733dde3861cbfb3121d381e4e7a21 |
 | mp3d_for_gibson.tar.gz | 8e282c87806760581c55d59729d8308b |
