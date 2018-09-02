@@ -9,6 +9,10 @@ To generate your MD5 checksum on Linux, run `md5sum path/to/file` on the downloa
 | --- | --- |
 |assets_core_v2.tar.gz | f9324517d64cfb45d5479ddc5476af60| 
 
+### Starter dataset
+| File Name | MD5 checksum |
+| --- | --- |
+| dataset.tar.gz | 2b941beb5c5d299bf2ba20bbd0f4b880| 
 
 ### Data Splits
 | File Name | MD5 checksum |
