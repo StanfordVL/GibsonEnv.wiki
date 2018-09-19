@@ -1,7 +1,7 @@
 - How to run GibsonEnv in headless mode if I have X server running?
 
 - Follow these steps:
-
+  0. First run `xhost +local:root` on your host machine to enable display. You may need to run `export DISPLAY=:0.0` 
   1. Install nvidia-docker2 dependencies following the starter guide.
   2. Use `openssl req -new -x509 -days 365 -nodes -out self.pem -keyout self.pem` create `self.pem` file
   3. `docker build -f Dockerfile_server -t gibson_server .` use the `Dockerfile_server` to build a new docker image that support virtualgl and turbovnc
