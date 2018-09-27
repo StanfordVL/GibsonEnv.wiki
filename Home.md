@@ -19,7 +19,7 @@ See [this guide](https://github.com/StanfordVL/GibsonEnv/wiki/Running-GibsonEnv-
 
 ### How can I run multiple Gibson instances on one machine?
 
-### How can I run multiple Gibson on NGC?
+### How can I run Gibson on NGC?
 ```bash
 docker pull xf1280/gibson:ngc-0.3.1
 docker tag xf1280/gibson:ngc-0.3.1  nvcr.io/<your organization>/gibson_server:0.3.1
