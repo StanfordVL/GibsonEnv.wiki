@@ -19,10 +19,14 @@ See [this guide](https://github.com/StanfordVL/GibsonEnv/wiki/Running-GibsonEnv-
 
 ### How can I run multiple Gibson instances on one machine?
 
-### How can I run Gibson on NGC?
+### How can I run Gibson on Nvidia GPU Cloud(NGC)?
 ```bash
 docker pull xf1280/gibson:ngc-0.3.1
 docker tag xf1280/gibson:ngc-0.3.1  nvcr.io/<your organization>/gibson_server:0.3.1
 docker push nvcr.io/<your organization>/gibson_server:0.3.1
 ngc batch run --name "gibson experiment" --image "<your organization>/gibson_server:0.3.1" --ace nv-us-west-2 --instance ngcv8 --commandline "training command" --datasetid <id>:/root/mount/gibson_data --result /tmp/gibson
 ```
+
+### How can I run Gibson on Google Cloud Platform(GCP)?
+
+Visit the [guide](https://github.com/StanfordVL/GibsonEnv/wiki/Setup-guide-on-GCP). 
