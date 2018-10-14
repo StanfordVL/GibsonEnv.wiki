@@ -1,7 +1,8 @@
 Here are the steps to run gibson on GCP, 
 
 ### Provisioning
-Use a similar configuration as the following to create a virtual machine, choose K80, P100 or V100 GPU. 
+Use a similar configuration as the following to create a virtual machine, choose K80, P100 or V100 GPU. I choose `c1-deeplearning-pytorch-0-4-cu92-20181009` image because it has CUDA and nvidia-docker already installed so requires minimal setup. 
+
 ![](https://github.com/StanfordVL/GibsonEnv/blob/dev/misc/template.png?raw=true)
 
 ### Setup
