@@ -22,8 +22,7 @@ docker pull xf1280/gibson:0.3.1
 
 ### Running
 
-`docker run --runtime=nvidia -ti -v <dataset root>:/root/mount/gibson/gibson/assets/data
-set -p 5001:5001 xf1280/gibson:0.3.1`
+`docker run --runtime=nvidia -ti -v <dataset root>:/root/mount/gibson/gibson/assets/dataset -p 5001:5001 xf1280/gibson:0.3.1`
 
 In docker container, open `tmux` and run `python examples/demo/benchmark_fps.py` in one tab and `python gibson/utils/web_ui.py` in another.
 
