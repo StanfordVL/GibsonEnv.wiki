@@ -23,3 +23,4 @@ To generate your MD5 checksum on Linux, run `md5sum path/to/file` on the downloa
 | gibson_full.tar.gz | ea13951e852cb83c309e9a50d65ee45d |
 | gibson_fullplus.tar.gz | 19d733dde3861cbfb3121d381e4e7a21 |
 | mp3d_for_gibson.tar.gz | 8e282c87806760581c55d59729d8308b |
+| gibson_habitat.zip | 35f274a781eba9ed1b77feba50d040da | 
