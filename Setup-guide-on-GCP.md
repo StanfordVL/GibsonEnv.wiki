@@ -15,7 +15,7 @@ Use a similar configuration as the following to create a virtual machine, choose
 3. Download dataset and pull gibson docker:
 
 ```bash
-wget https://storage.googleapis.com/gibsonassets/dataset.tar.gz
+wget https://storage.googleapis.com/gibson_scenes/dataset.tar.gz
 tar -zxf dataset.tar.gz
 docker pull xf1280/gibson:0.3.1
 ```
